@@ -2,6 +2,8 @@
 
 Small DNS server. Answers configured local names for your LAN, forwards
 everything else upstream (e.g. Cloudflare) or resolves it recursively itself.
+This keeps your lookups private to your local network preventing your ISP
+from recording or snooping on your DNS queries.
 
 ## Install
 
